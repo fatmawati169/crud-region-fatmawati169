@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Region Detail</title>
+</head>
+<body>
+
+<h2>Region Detail</h2>
+
+<p><b>ID:</b> <span th:text="${region.id}"></span></p>
+<p><b>Name:</b> <span th:text="${region.name}"></span></p>
+
+<br>
+<a th:href="@{/regions}">Back to List</a>
+
+</body>
+</html>

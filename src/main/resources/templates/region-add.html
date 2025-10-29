@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Region</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f9fc;
+            margin: 40px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h2 { text-align: center; color: #333; }
+        form div { margin-bottom: 15px; }
+        label { display: block; color: #555; margin-bottom: 5px; }
+        input[type="text"] {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #0056b3; }
+        a { text-decoration: none; color: #555; margin-left: 10px; }
+        a:hover { color: #007bff; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Add Region</h2>
+
+    <form th:action="@{/region/save}" th:object="${region}" method="post">
+        <div>
+            <label for="name">Region Name:</label>
+            <input type="text" id="name" th:field="*{name}" placeholder="Enter region name" required>
+        </div>
+
+        <div>
+            <label for="code">Region Code:</label>
+            <input type="text" id="code" th:field="*{code}" placeholder="Enter region code" required>
+        </div>
+
+        <div style="text-align: center;">
+            <button type="submit">Save</button>
+            <a th:href="@{/region}">Cancel</a>
+        </div>
+    </form>
+</div>
+</body>
+</html>

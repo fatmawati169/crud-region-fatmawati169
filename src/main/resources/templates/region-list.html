@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Region List</title>
+</head>
+<body>
+<h2>Region List</h2>
+
+<!-- tombol ADD yang benar -->
+<a th:href="@{/region/add}">➕ Add Region</a>
+<br><br>
+
+<table border="1" cellpadding="10">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Region Name</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="reg : ${regions}">
+        <td th:text="${reg.id}"></td>
+        <td th:text="${reg.name}"></td>
+        <td>
+            <a th:href="@{/region/edit/{id}(id=${reg.id})}">Edit</a> |
+            <a th:href="@{/region/delete/{id}(id=${reg.id})}">Delete</a>
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
