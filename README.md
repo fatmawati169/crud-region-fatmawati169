@@ -37,15 +37,7 @@ Project ini merupakan implementasi CRUD (Create, Read, Update, Delete) untuk dat
 
 ## 📸 Screenshots
 
-### 🟢 Daftar Region
-![Region List](screenshots/list-region.png)
-
-### 🟢 Tambah Region
-![Add Region](screenshots/add-region.png)
-
-### 🟢 Edit Region
-![Edit Region](screenshots/edit-region.png)
-
-### 🟢 Database (H2 Console)
-![H2 Console](screenshots/h2-console.png)
->>>>>>> edbc85d (initial commit - CRUD Region project)
+![Add Region](src/screenshots/add-region.png)
+![Edit Region](src/screenshots/edit-region.png)
+![H2 Console](src/screenshots/h2-console.png)
+![List Region](src/screenshots/list-region.png)
